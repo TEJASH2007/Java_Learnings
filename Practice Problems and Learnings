@@ -1,0 +1,44 @@
+Problem : https://www.hackerrank.com/challenges/java-stdin-stdout/problem?isFullScreen=true
+Learning : sc.nextLine terminates at the new Line character "\n" 
+        when the input is like : 
+        32.7
+        Tejash
+Then Take the input like :
+  double a = sc.nextDouble();
+  string s = sc.nextLine();
+
+  then s will be empty  because the newLine character is still present in the input buffer of the 32.7
+
+If we use sc.next();  then s will gets the Tejash but if string contains the muliple words then it will get only the first word .
+
+Problem : https://www.hackerrank.com/challenges/java-datatypes/problem?isFullScreen=true
+Java has the 8  primitive datatypes : int , float , double , byte , short , char , boolean , long 
+Order : byte < short < int < long
+Range for Byte : [-128 , 127]
+          Short : 16 bit signed 2's complement number
+          int  : 32 bit signed 2's complement number
+
+Data Type : Class Name : bits
+Byte       Byte          8
+Short       Short        16
+int         Integer      32
+long        Long         64
+
+For every class of the Premitive Data type  they have two data members MIN_VALUE , MAX_VALUE 
+
+Remark :  If any number is too much large ex : int a = sc.nextInt();  where input is 12345678999999
+then scanner class will throw the error but still input stream is pointing at 1  so if we write sc.next()  then output will be 12345678999999
+Means if scanner fails to scan something then it is not fluse the input from the stream
+
+
+We can use the Loops like :
+while(sc.hasNextInt()){   // sc.hasNextLine() , sc.hasNextLong() , sc.hasNextShort ...
+  
+}
+
+Problem : https://www.hackerrank.com/challenges/java-static-initializer-block/problem?isFullScreen=true
+Java Initializer Block : https://docs.oracle.com/javase/tutorial/java/javaOO/initial.html
+
+Remark : To convert the int to String we can do it like     ::    String s = Integer.toString();
+
+
