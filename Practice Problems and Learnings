@@ -41,4 +41,20 @@ Java Initializer Block : https://docs.oracle.com/javase/tutorial/java/javaOO/ini
 
 Remark : To convert the int to String we can do it like     ::    String s = Integer.toString();
 
+Remark : Java array has the length named property where for the String class has the length() named method
+so : int arrSz = arr.length
+     int sLen = s.length();
 
+String : 
+1 .  It belongs to the java.lang package
+2 .  Strings are immutable
+3 .  Safe to share across the threads (?)
+4 .  String literals are stored in the string pool .
+[string literal is a sequence of characters written directly in source 
+code—usually inside quotation marks (like "Hello, world!" or 'hello')—to represent a fixed text value. It is called "literal" 
+because the text is written out directly as itself rather than computed at runtime or stored in a variable.]
+
+Read About the String Constant pool[scp] : 
+https://medium.com/@bhangalekunal2631996/understanding-java-string-constant-pool-concepts-mechanisms-and-examples-with-diagrams-010122c7ced0
+
+String methods : https://www.geeksforgeeks.org/java/java-equals-compareto-equalsignorecase-and-compare/
